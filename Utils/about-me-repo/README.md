@@ -1,0 +1,1 @@
+The Lord Jesus Christ is blessing me with a house in 2027 in Jesus Christ name. Amen
